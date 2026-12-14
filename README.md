@@ -2,12 +2,12 @@
 
 Aplicativo para organistas acompanharem o progresso de estudo: escalas, hinos, coros, métodos (Volumes 1 a 4) e fases do MSA. Cada item pode ser marcado com resultado, data e anotações.
 
-> Tema escuro, interface em português (pt-BR).
+> Tema escuro, interface em português (pt-BR), com cor de destaque personalizável.
 
 ## Funcionalidades
 
-- **Login / cadastro** com tela de boas-vindas.
-- **Tela Hoje**: resumo do dia e contadores de progresso por seção.
+- **Login / cadastro** com tela de boas-vindas e botão para escolher a cor de destaque.
+- **Tela Hoje**: resumo do dia, botão para alterar a cor e contadores de progresso por seção.
 - **Listas por seção**: escalas, hinos, volumes e MSA, agrupadas por categoria.
 - **Botão Marcar** em todos os itens, que abre a tela **Registrar progresso**.
 - **Registrar progresso**: resultado (Passou / Não passou / Em avaliação), data de conclusão, anotações e histórico do item.
