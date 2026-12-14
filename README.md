@@ -6,8 +6,9 @@ Aplicativo para organistas acompanharem o progresso de estudo: escalas, hinos, c
 
 ## Funcionalidades
 
-- **Login / cadastro** com tela de boas-vindas e botão para escolher a cor de destaque.
-- **Tela Hoje**: resumo do dia, botão para alterar a cor e contadores de progresso por seção.
+- **Login / cadastro** com tela de boas-vindas.
+- **Tela Hoje**: resumo do dia e contadores de progresso por seção.
+- **Cores**: escolha entre oito cores de destaque ou abra o seletor para definir uma cor personalizada; a escolha fica salva no navegador e por conta.
 - **Listas por seção**: escalas, hinos, volumes e MSA, agrupadas por categoria.
 - **Botão Marcar** em todos os itens, que abre a tela **Registrar progresso**.
 - **Registrar progresso**: resultado (Passou / Não passou / Em avaliação), data de conclusão, anotações e histórico do item.
